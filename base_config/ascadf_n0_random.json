@@ -1,0 +1,17 @@
+{
+    "start_channels": 32, 
+    "patch_size": 111, 
+    "embedding_pool": 120, 
+    "embedding_stride": 2, 
+    "encoder_depths": 0, 
+    "encoder_kernel": 66, 
+    "encoder_pool_kernel": 102, 
+    "encoder_pool_stride": 3, 
+    "mlp_depths": 3, 
+    "mlp_widths": 128, 
+    "dropout": 0.4, 
+    "hidden_act": "elu", 
+    "lr": 0.007252534174001035,  
+    "num_epoch": 140, 
+    "use_scheduler": 1
+}

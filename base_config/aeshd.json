@@ -1,0 +1,13 @@
+{
+    "start_channels": 16, 
+    "patch_size": 89, 
+    "embedding_pool": 21, 
+    "embedding_stride": 3, 
+    "encoder_depths": 0, 
+    "encoder_pool_kernel": 44, 
+    "encoder_pool_stride": 2, 
+    "mlp_depths": 3, 
+    "mlp_widths": 32, 
+    "dropout": 0.2, 
+    "hidden_act": "selu"
+}
